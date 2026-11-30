@@ -1,5 +1,6 @@
 ---
-title: A Women's Resources Zine for Fort Worth
+layout: default
+title: Community & Women's Resource Directory
 ---
 
 <link rel="stylesheet" href="styles.css">
