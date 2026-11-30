@@ -1,3 +1,7 @@
+---
+title: A Women's Resources Zine for Fort Worth
+---
+
 <link rel="stylesheet" href="styles.css">
 
 # Community & Women's Resource Directory
