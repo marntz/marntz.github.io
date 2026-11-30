@@ -1,84 +1,72 @@
 ---
 layout: default
-title: Community & Women's Resource Directory
+title: Fort Worth Fems
 ---
 
 <link rel="stylesheet" href="styles.css">
 
-# Community & Women's Resource Directory
-
-## Counseling & Emotional Support
-
-* **Serenity Harbor Counseling**  
- [800.555.0192](tel:800.555.0192)  
-  [serenityharborcare.example.org](https://example.org)
-
-* **Meadowbrook Women's Therapy**  
- [888.555.0148](tel:888.555.0148)  
-  [example.com](https://://example.com)
-
-* **New Dawn Support Collective**  
- [877.555.0173](tel:877.555.0173)  
-  [newdawncollective.example.org](https://example.org)
+# Women's Resources in Fort Worth
 
 ## Women's Health & Wellness
 
-* **Lotus Blossom Clinic**  
- [800.555.0129](tel:800.555.0129)  
-  [lotusblossomhealth.example.org](https://example.org)
+* **Planned Parenthood**  
+ [800.230.7526](tel:800.230.7526)  
+  [plannedparenthood.org](https://plannedparenthood.org)
 
-* **Willow Tree Midwifery & Care**  
- [866.555.0184](tel:866.555.0184)  
-  [example.com](https://://example.com)
+* **Tarrant Co. Public Health**  
+ [817.248.6299](tel:817.248.6299)  
 
-* **Haven Holistic Wellness**  
- [888.555.0161](tel:888.555.0161)  
-  [havenholistic.example.org](https://example.org)
+* **FENOM**  
+ [817.924.2111](tel:817.924.2111)  
+  [fenomhealth.com](https://fenomhealth.com)
 
-## LGBTQ+ Resources
+* **Moncrief Cancer Institute**  
+ [817.288.9800](tel:817.288.9800)  
+  [moncrief.com](https://moncrief.com)
 
-* **Prism Alliance Center**  
- [800.555.0115](tel:800.555.0115)  
-  [prismalliance.example.org](https://example.org)
+## Counseling & Emotional Support
 
-* **Sapphire Youth & Family Network**  
- [877.555.0199](tel:877.555.0199)  
-  [sapphirenetwork.example.org](https://example.org)
+* **Rooted Rebellion Therapy**  
+ [817.381.6866](tel:817.381.6866)  
+  [aliciahb.com](https://aliciahb.com)
 
-* **Out & Proud Peer Helpline**  
- [888.555.0137](tel:888.555.0137)  
-  [example.com](https://://example.com)
+* **Texas Wesleyan Community Counselling**  
+ [817.531.4847](tel:817.531.4847)  
+  [txwes.edu/student-life/student-resources/counseling-services](https://txwes.edu/student-life/student-resources/counseling-services)
 
-## Legal Aid & Advocacy
-
-* **Justice for Her Legal Clinic**  
- [800.555.0144](tel:800.555.0144)  
-  [justiceforher.example.org](https://example.org)
-
-* **Equal Rights Family Advocates**  
- [866.555.0102](tel:866.555.0102)  
-  [equalrightsadvocates.example.org](https://example.org)
+* **Family Counseling Center**  
+ [817.276.3617](tel:817.276.3617)  
+  [family-counseling.org](https://family-counseling.org)
 
 ## Safe Housing & Crisis Shelters
 
-* **Safe Haven Emergency Shelter**  
- [800.555.0198](tel:800.555.0198)  
-  [safehavenshelter.example.org](https://example.org)
+* **One Safe Place**  
+ [817.916.4323](tel:817.916.4323)  
+  [onesafeplace.org](https://onesafeplace.org)
 
-* **Stepping Stones Transitional Housing**  
- [877.555.0156](tel:877.555.0156)  
-  [steppingstoneshome.example.org](https://example.org)
+* **The Archway**  
+ [877.701.7233](tel:877.701.7233)  
+  [thearchwaytx.org](https://thearchwaytx.org)
 
-* **Hope House 24/7 Hotline**  
- [888.555.0121](tel:888.555.0121)  
-  [example.com](https://://example.com)
+## LGBTQ+ Resources
 
-## Career & Financial Empowerment
+* **Finn's Place**  
+ [469.829.9721](tel:469.829.9721)  
+  [finnsplacetx.org](https://finnsplacetx.org)
 
-* **Rise & Thrive Career Coaching**  
- [800.555.0167](tel:800.555.0167)  
-  [example.com](https://://example.com)
+* **LGBTQ Saves**  
+  [lgbtqsaves.org](https://lgbtqsaves.org)
 
-* **Women's Micro-Enterprise Fund**  
- [866.555.0189](tel:866.555.0189)  
-  [womensmicrofund.example.org](https://example.org)
+## Legal Aid & Advocacy
+
+* **Women's Center of Tarrant County Rape Crisis Hotline**  
+ [817.927.2737](tel:817.927.2737)  
+  [wctc.org/programs/rape-crisis-victim-services](https://wctc.org/programs/rape-crisis-victim-services/)
+
+* **Tarrant County District Attorney Victim Assistance**  
+ [817.884.2740](tel:817.884.2740)  
+
+* **Methodist Justice Ministry**  
+ [817.339.2407](tel:817.339.2407)  
+  [methodistjusticeministry.org](https://methodistjusticeministry.org)
+
