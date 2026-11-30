@@ -1,0 +1,196 @@
+/* Import soft, feminine sans-serif fonts */
+@import url('https://googleapis.com');
+
+:root {
+  --bg-pastel-pink: #f3d3df;
+  --accent-rose: #b85d79;
+  --accent-blush: #ecadc3;
+  --text-dark: #2a2426;
+  --link-black: #111111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-pastel-pink);
+}
+
+body {
+  background-color: transparent;
+  color: var(--text-dark);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 3rem 4rem;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  overflow-x: hidden;
+  
+  /* 3-Column Brochure Layout on Desktop */
+  column-count: 3;
+  column-gap: 3.5rem;
+  column-rule: 1px solid var(--accent-blush);
+}
+
+/* Main Document Title spans across all 3 columns */
+h1 {
+  column-span: all;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 2.25rem;
+  color: var(--accent-rose);
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--accent-blush);
+  letter-spacing: 0.02em;
+}
+
+/* Category Headings (Chrome & Firefox Anti-Orphan Compatible) */
+h2 {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--accent-rose);
+  margin-top: 0;
+  border-bottom: none;
+  
+  /* Standard / Chromium column-break rules */
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+
+  /* Firefox-compatible anti-orphan overlap */
+  margin-bottom: -5.5rem;
+  padding-bottom: 6.25rem;
+}
+
+/* Draws the dashed line directly under the heading text (even if it wraps to 2 lines) */
+h2::after {
+  content: "";
+  display: block;
+  width: 100%;
+  border-bottom: 1px dashed var(--accent-rose);
+  margin-top: 0.35rem;
+}
+
+
+/* Resource Lists */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0;
+  margin-bottom: 2.25rem;
+
+  /* Standard / Chromium column-break reinforcement */
+  break-before: avoid;
+  page-break-before: avoid;
+}
+
+/* Keep the first resource item attached and clickable above h2's padding */
+h2 + ul {
+  margin-top: 0;
+  position: relative;
+  z-index: 1;
+}
+
+h2 + ul > li:first-child {
+  break-before: avoid;
+  page-break-before: avoid;
+}
+
+/* Individual Resource Entries */
+li {
+  margin-bottom: 1.35rem;
+  padding-left: 0.5rem;
+  
+  /* Keeps a single contact card from splitting across two columns */
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Resource Name */
+li strong {
+  display: inline-block;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  margin-bottom: 0.2rem;
+}
+
+/* Hyperlinks (Phone numbers & Web addresses) */
+a {
+  color: var(--link-black);
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+}
+
+a:hover,
+a:focus {
+  font-style: italic;
+  text-decoration: none;
+}
+
+/* Semi-transparent Desktop Background Overlay Graphics (SVG Watermarks) */
+html::before,
+html::after {
+  content: "";
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.16;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/* Top-Left Botanical Graphic */
+html::before {
+  top: -30px;
+  left: -30px;
+  width: 340px;
+  height: 340px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 200'%3E%3Cpath fill='%23d47a96' d='M100 20 C120 60 160 80 180 100 C140 120 120 160 100 180 C80 140 40 120 20 100 C60 80 80 40 100 20 Z'/%3E%3Ccircle cx='100' cy='100' r='22' fill='%23fdf2f6'/%3E%3Cpath fill='%23d47a96' d='M45 45 C75 55 95 75 100 100 C75 95 55 75 45 45 Z'/%3E%3Cpath fill='%23d47a96' d='M155 155 C125 145 105 125 100 100 C125 105 145 125 155 155 Z'/%3E%3C/svg%3E");
+}
+
+/* Bottom-Right Floral Graphic */
+html::after {
+  bottom: -40px;
+  right: -40px;
+  width: 380px;
+  height: 380px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='75' fill='none' stroke='%23d47a96' stroke-width='3' stroke-dasharray='8 6'/%3E%3Cpath fill='%23d47a96' d='M100 35 C115 70 130 85 165 100 C130 115 115 130 100 165 C85 130 70 115 35 100 C70 85 85 70 100 35 Z'/%3E%3Ccircle cx='100' cy='100' r='16' fill='%23fdf2f6'/%3E%3C/svg%3E");
+}
+
+/* Responsive Tablet View (2 Columns) */
+@media (max-width: 1024px) {
+  body {
+    column-count: 2;
+    padding: 2rem 2.5rem;
+  }
+}
+
+/* Responsive Mobile View (1 Column & Hide Background Overlays) */
+@media (max-width: 700px) {
+  body {
+    column-count: 1;
+    column-rule: none;
+    padding: 1.5rem 1.25rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    margin-bottom: 1.75rem;
+  }
+
+  /* Hide overlay graphics on mobile layout */
+  html::before,
+  html::after {
+    display: none;
+  }
+}
