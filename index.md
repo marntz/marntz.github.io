@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Fort Worth Femmess
+title: Fort Worth Femmes
 ---
 
 <link rel="stylesheet" href="styles.css">
